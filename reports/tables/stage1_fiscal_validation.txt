@@ -1,0 +1,153 @@
+Stage 1. State government fiscal panel
+==========================================================================
+source : Census Annual Survey of State Government Finances (API)
+govtype: 002, state government, a census of all 50 states (no sampling error)
+
+AGGREGATE DEFINITIONS, read from the Census State sheet
+  revenue_total            101 item codes  A01,A03,A09,A10,A12,A16...
+  revenue_general           85 item codes  A01,A03,A09,A10,A12,A16...
+  revenue_intergov          29 item codes  B01,B21,B22,B30,B42,B43...
+  taxes_total               25 item codes  T01,T09,T10,T11,T12,T13...
+  expenditure_total        145 item codes  E01,E03,E04,E05,E12,E16...
+  interest_general_debt      1 item codes  I89
+  debt_outstanding           3 item codes  44T,49U,64V
+  debt_outstanding_lt        2 item codes  44T,49U
+  debt_outstanding_st        1 item codes  64V
+  debt_issued_lt             2 item codes  24T,29U
+  debt_retired_lt            2 item codes  34T,39U
+  cash_and_securities        8 item codes  W01,W31,W61,Y07,Y08,Y21...
+
+FILTER LADDER
+step                                                             rows
+0  raw API rows, all years                                    267,900
+1  GOVTYPE 002 (state government)                             267,900
+2  drop non-state geographies                                 267,900
+3  drop Census precomputed AGG rows (kept for checking)       219,150
+4  drop rows with unparseable amount                          219,150
+
+ITEM CODE COUNT BY YEAR
+The 2022-2024 API files are noticeably smaller than 2012-2021.
+This is a real change in what Census reports, not a download problem.
+  2012   371 distinct item codes
+  2013   371 distinct item codes
+  2014   371 distinct item codes
+  2015   371 distinct item codes
+  2016   371 distinct item codes
+  2017   358 distinct item codes
+  2018   358 distinct item codes
+  2019   357 distinct item codes
+  2020   357 distinct item codes
+  2021   357 distinct item codes
+  2022   247 distinct item codes
+  2023   247 distinct item codes
+  2024   247 distinct item codes
+
+MISSING NEEDED ITEM CODES, by year
+  2012: 4 missing -> X30,X50,X71,Z01
+  2013: 4 missing -> X30,X50,X71,Z01
+  2014: 4 missing -> X30,X50,X71,Z01
+  2015: 4 missing -> X30,X50,X71,Z01
+  2016: 4 missing -> X30,X50,X71,Z01
+  2017: 2 missing -> X30,X71
+  2018: 2 missing -> X30,X71
+  2019: 3 missing -> J85,X30,X71
+  2020: 3 missing -> J85,X30,X71
+  2021: 3 missing -> J85,X30,X71
+  2022: 63 missing -> 24T,34T,44T,B43,B91,B92,B93,B94,D91,D92,D93,D94,E74,E75...
+  2023: 64 missing -> 24T,34T,44T,B43,B91,B92,B93,B94,D91,D92,D93,D94,E74,E75...
+  2024: 64 missing -> 24T,34T,44T,B43,B91,B92,B93,B94,D91,D92,D93,D94,E74,E75...
+
+EXTERNAL VALIDATION vs 2021 state-by-level file (21statetypepu.txt)
+--------------------------------------------------------------------------
+A different Census pipeline than the API. Disagreement here means one
+of the two is wrong, which internal consistency could never reveal.
+item-code/state cells compared: 8,928
+exact matches: 7,052 (78.99%)
+mismatches:    1,876
+largest absolute mismatches:
+  NC X01  api=     2,486,042  ext=    19,930,087  diff= -17,444,045
+  NY E89  api=    10,105,686  ext=     2,591,795  diff=   7,513,891
+  AL Z01  api=    46,175,981  ext=    39,128,558  diff=   7,047,423
+  IN B79  api=    20,246,985  ext=    14,973,818  diff=   5,273,167
+  NJ E21  api=     1,351,730  ext=     4,591,455  diff=  -3,239,725
+  NJ E12  api=     3,917,435  ext=       707,741  diff=   3,209,694
+  CT E89  api=     4,515,125  ext=     1,355,454  diff=   3,159,671
+  HI B42  api=     5,125,885  ext=     2,081,280  diff=   3,044,605
+  CA E59  api=     2,183,740  ext=     4,884,937  diff=  -2,701,197
+  NJ E89  api=     3,973,785  ext=     6,356,422  diff=  -2,382,637
+
+SUMMATION CHECK vs Census precomputed AGG rows
+--------------------------------------------------------------------------
+Census precomputed aggregate rows available: 48,750
+distinct AGG_DESC codes: 75
+The API labels aggregates by SF#### codes whose mapping to the
+Description text in the xlsx is not published in either file, so these
+rows are reported but NOT used to validate a named aggregate. Doing
+that would mean guessing which SF code is 'Debt outstanding'.
+
+THE 2022 DEFINITION BREAK
+--------------------------------------------------------------------------
+Census retired item codes 44T, 24T and 34T after the 2021 survey.
+44T was a median 32.6% of total debt outstanding in 2021.
+It is NOT folded into 49U. Verified against the 2022 technical
+documentation and against 22statetypepu.txt, where 44T has 0 rows.
+
+  median 44T share of debt outstanding, by year:
+    2012   38.5%
+    2013   37.0%
+    2014   35.1%
+    2015   34.8%
+    2016   33.3%
+    2017   33.0%
+    2018   33.4%
+    2019   34.1%
+    2020   35.0%
+    2021   32.6%
+    2022    0.0%
+    2023    0.0%
+    2024    0.0%
+
+  The ratio LOOKS continuous across the break but is not safe:
+  state-level 2021->2022 changes in numerator and denominator are
+  inconsistent (correlation between 44T share and interest change:
+  -0.28). 2012-2021 and 2022-2024 are separate measurement regimes,
+  labelled in column `definition_era`. They are NOT spliced here.
+
+OUTCOME VARIABLE DISTRIBUTION  (interest on general debt / debt outstanding)
+  n           650
+  mean        0.0376
+  median      0.0381
+  sd          0.0138
+  min         0.0098  (SC 2022)
+  max         0.2374  (ID 2024)
+  p1 / p99    0.0114 / 0.0692
+
+  by year (median):
+    2012  0.0417
+    2013  0.0410
+    2014  0.0393
+    2015  0.0384
+    2016  0.0376
+    2017  0.0387
+    2018  0.0370
+    2019  0.0364
+    2020  0.0385
+    2021  0.0366
+    2022  0.0330
+    2023  0.0357
+    2024  0.0363
+
+IMPLAUSIBLE RATES (above 15% or below 0.5%): 1
+  ID 2024  rate=0.2374  interest=172,972  debt=728,591
+  Flagged, not dropped. Dropping them is a modeling decision for the
+  author, not something this script should make silently.
+
+PANEL COVERAGE
+  state-years: 650
+  states:      50
+  years:       2012-2024
+  balanced?    650 of 650 (balanced)
+
+WROTE
+  /Users/ridhungujja/Downloads/partisan-divergence/data/processed/state_fiscal_panel.csv
+  /Users/ridhungujja/Downloads/partisan-divergence/data/processed/state_fiscal_panel.parquet

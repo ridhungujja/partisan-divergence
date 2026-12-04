@@ -3,3 +3,6 @@ pandas>=2.2
 pyarrow>=16
 matplotlib>=3.8
 certifi>=2024.2
+statsmodels>=0.14
+scipy>=1.11
+openpyxl>=3.1

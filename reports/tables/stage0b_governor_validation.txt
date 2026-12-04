@@ -1,0 +1,74 @@
+Stage 0b. Governor party panel
+========================================================================
+source: united_states_governors_1775_2020.csv
+window: 1996-2022
+
+FILTER LADDER
+step                                                       rows
+0  raw source rows (1775-2020)                            12345
+1  drop territories and DC                                12027
+2  keep the 50 states                                     12027
+3  restrict to 1996-2022                                   1243
+4  one row per state-year (incoming governor)              1095
+
+state-years with more than one governor in the source: 145
+of those, resolved by the incoming-governor rule:       144
+left unresolved and therefore missing:                  1
+
+UNRESOLVED state-years (left missing, not guessed):
+  New Jersey 2002: James E. McGreevey (Democrat, 2002 - 2004), Richard J. Codey (Democrat, 2002 - 2002), John O. Bennett (Republican, 2002 - 2002), Donald T. DiFrancesco (Republican, 2001 - 2002)
+
+COVERAGE on the full 50-state grid
+  year  coded
+  1996     50
+  1997     50
+  1998     50
+  1999     50
+  2000     50
+  2001     50
+  2002     49   <- incomplete
+  2003     50
+  2004     50
+  2005     49   <- incomplete
+  2006     50
+  2007     50
+  2008     50
+  2009     50
+  2010     48   <- incomplete
+  2011     47   <- incomplete
+  2012     46   <- incomplete
+  2013     46   <- incomplete
+  2014     44   <- incomplete
+  2015     44   <- incomplete
+  2016     35   <- incomplete
+  2017     33   <- incomplete
+  2018     25   <- incomplete
+  2019     21   <- incomplete
+  2020      1   <- incomplete
+  2021      0   <- incomplete
+  2022      0   <- incomplete
+
+state-years coded: 1088 of 1350
+
+EXTERNAL VALIDATION vs Correlates of State Policy govparty_a
+------------------------------------------------------------------------
+govparty_a observed values: [np.float64(0.0), np.float64(0.5), np.float64(0.538251366), np.float64(1.0)]
+decode check passed: govparty_a is 1=Democrat, 0=Republican
+(verified against 8 governor-years of public record; fractional values
+ mark independents or mid-year splits and are left uncoded)
+overlapping state-years compared: 780 (1996-2011)
+agree:    773
+disagree: 7  (0.90% of overlap)
+
+DISAGREEMENTS (each needs a human decision, see CONCERNS.md):
+  Alaska           2002  dataverse=R (Frank H. Murkowski, Republican)  csp=D
+  California       2003  dataverse=R (Arnold Schwarzenegger, Republican)  csp=D
+  Hawaii           2002  dataverse=R (Linda Lingle, Republican)  csp=D
+  Hawaii           2010  dataverse=D (Neil Abercrombie, Democrat)  csp=R
+  Kentucky         2003  dataverse=R (Ernie Fletcher, Republican)  csp=D
+  Kentucky         2007  dataverse=D (Steven L. Beshear, Democrat)  csp=R
+  Virginia         2010  dataverse=R (Robert McDonnell, Republican)  csp=D
+
+WROTE
+  /Users/ridhungujja/Downloads/partisan-divergence/data/processed/governor_party.csv
+  /Users/ridhungujja/Downloads/partisan-divergence/data/processed/governor_party.parquet

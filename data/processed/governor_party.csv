@@ -1,0 +1,1351 @@
+st,state,year,gov_party,governor,party,term_start,term_end
+AK,Alaska,1996,D,Tony Knowles,Democrat,1994.0,2002.0
+AK,Alaska,1997,D,Tony Knowles,Democrat,1994.0,2002.0
+AK,Alaska,1998,D,Tony Knowles,Democrat,1994.0,2002.0
+AK,Alaska,1999,D,Tony Knowles,Democrat,1994.0,2002.0
+AK,Alaska,2000,D,Tony Knowles,Democrat,1994.0,2002.0
+AK,Alaska,2001,D,Tony Knowles,Democrat,1994.0,2002.0
+AK,Alaska,2002,R,Frank H. Murkowski,Republican,2002.0,2006.0
+AK,Alaska,2003,R,Frank H. Murkowski,Republican,2002.0,2006.0
+AK,Alaska,2004,R,Frank H. Murkowski,Republican,2002.0,2006.0
+AK,Alaska,2005,R,Frank H. Murkowski,Republican,2002.0,2006.0
+AK,Alaska,2006,R,Sarah Palin,Republican,2006.0,2009.0
+AK,Alaska,2007,R,Sarah Palin,Republican,2006.0,2009.0
+AK,Alaska,2008,R,Sarah Palin,Republican,2006.0,2009.0
+AK,Alaska,2009,R,Sean Parnell,Republican,2009.0,2014.0
+AK,Alaska,2010,R,Sean Parnell,Republican,2009.0,2014.0
+AK,Alaska,2011,R,Sean Parnell,Republican,2009.0,2014.0
+AK,Alaska,2012,R,Sean Parnell,Republican,2009.0,2014.0
+AK,Alaska,2013,R,Sean Parnell,Republican,2009.0,2014.0
+AK,Alaska,2014,I,Bill Walker,Independent,2014.0,2018.0
+AK,Alaska,2015,I,Bill Walker,Independent,2014.0,2018.0
+AK,Alaska,2016,I,Bill Walker,Independent,2014.0,2018.0
+AK,Alaska,2017,I,Bill Walker,Independent,2014.0,2018.0
+AK,Alaska,2018,I,Bill Walker,Independent,2014.0,2018.0
+AK,Alaska,2019,,,,,
+AK,Alaska,2020,,,,,
+AK,Alaska,2021,,,,,
+AK,Alaska,2022,,,,,
+AL,Alabama,1996,R,Forrest Hood James,Republican,1995.0,1999.0
+AL,Alabama,1997,R,Forrest Hood James,Republican,1995.0,1999.0
+AL,Alabama,1998,R,Forrest Hood James,Republican,1995.0,1999.0
+AL,Alabama,1999,D,Donald Eugene Siegelman,Democrat,1999.0,2003.0
+AL,Alabama,2000,D,Donald Eugene Siegelman,Democrat,1999.0,2003.0
+AL,Alabama,2001,D,Donald Eugene Siegelman,Democrat,1999.0,2003.0
+AL,Alabama,2002,D,Donald Eugene Siegelman,Democrat,1999.0,2003.0
+AL,Alabama,2003,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2004,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2005,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2006,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2007,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2008,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2009,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2010,R,Bob Riley,Republican,2003.0,2011.0
+AL,Alabama,2011,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2012,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2013,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2014,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2015,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2016,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2017,R,Robert Bentley,Republican,2011.0,2017.0
+AL,Alabama,2018,,,,,
+AL,Alabama,2019,,,,,
+AL,Alabama,2020,,,,,
+AL,Alabama,2021,,,,,
+AL,Alabama,2022,,,,,
+AR,Arkansas,1996,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,1997,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,1998,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,1999,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2000,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2001,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2002,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2003,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2004,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2005,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2006,R,Mike Huckabee,Republican,1996.0,2007.0
+AR,Arkansas,2007,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2008,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2009,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2010,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2011,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2012,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2013,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2014,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2015,D,Mike Beebe,Democrat,2007.0,2015.0
+AR,Arkansas,2016,,,,,
+AR,Arkansas,2017,,,,,
+AR,Arkansas,2018,,,,,
+AR,Arkansas,2019,,,,,
+AR,Arkansas,2020,,,,,
+AR,Arkansas,2021,,,,,
+AR,Arkansas,2022,,,,,
+AZ,Arizona,1996,R,J. Fife Symington,Republican,1991.0,1997.0
+AZ,Arizona,1997,R,Jane Dee Hull,Republican,1997.0,2003.0
+AZ,Arizona,1998,R,Jane Dee Hull,Republican,1997.0,2003.0
+AZ,Arizona,1999,R,Jane Dee Hull,Republican,1997.0,2003.0
+AZ,Arizona,2000,R,Jane Dee Hull,Republican,1997.0,2003.0
+AZ,Arizona,2001,R,Jane Dee Hull,Republican,1997.0,2003.0
+AZ,Arizona,2002,R,Jane Dee Hull,Republican,1997.0,2003.0
+AZ,Arizona,2003,D,Janet Napolitano,Democrat,2003.0,2009.0
+AZ,Arizona,2004,D,Janet Napolitano,Democrat,2003.0,2009.0
+AZ,Arizona,2005,D,Janet Napolitano,Democrat,2003.0,2009.0
+AZ,Arizona,2006,D,Janet Napolitano,Democrat,2003.0,2009.0
+AZ,Arizona,2007,D,Janet Napolitano,Democrat,2003.0,2009.0
+AZ,Arizona,2008,D,Janet Napolitano,Democrat,2003.0,2009.0
+AZ,Arizona,2009,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2010,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2011,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2012,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2013,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2014,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2015,R,Jan Brewer,Republican,2009.0,2015.0
+AZ,Arizona,2016,,,,,
+AZ,Arizona,2017,,,,,
+AZ,Arizona,2018,,,,,
+AZ,Arizona,2019,,,,,
+AZ,Arizona,2020,,,,,
+AZ,Arizona,2021,,,,,
+AZ,Arizona,2022,,,,,
+CA,California,1996,R,Pete Wilson,Republican,1991.0,1999.0
+CA,California,1997,R,Pete Wilson,Republican,1991.0,1999.0
+CA,California,1998,R,Pete Wilson,Republican,1991.0,1999.0
+CA,California,1999,D,Gray Davis,Democrat,1999.0,2003.0
+CA,California,2000,D,Gray Davis,Democrat,1999.0,2003.0
+CA,California,2001,D,Gray Davis,Democrat,1999.0,2003.0
+CA,California,2002,D,Gray Davis,Democrat,1999.0,2003.0
+CA,California,2003,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2004,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2005,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2006,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2007,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2008,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2009,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2010,R,Arnold Schwarzenegger,Republican,2003.0,2011.0
+CA,California,2011,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2012,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2013,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2014,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2015,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2016,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2017,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2018,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2019,D,Edmund G. Brown Jr.,Democrat,2011.0,2019.0
+CA,California,2020,,,,,
+CA,California,2021,,,,,
+CA,California,2022,,,,,
+CO,Colorado,1996,D,Roy Romer,Democrat,1987.0,1999.0
+CO,Colorado,1997,D,Roy Romer,Democrat,1987.0,1999.0
+CO,Colorado,1998,D,Roy Romer,Democrat,1987.0,1999.0
+CO,Colorado,1999,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2000,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2001,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2002,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2003,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2004,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2005,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2006,R,Bill Owens,Republican,1999.0,2007.0
+CO,Colorado,2007,D,Bill Ritter,Democrat,2007.0,2011.0
+CO,Colorado,2008,D,Bill Ritter,Democrat,2007.0,2011.0
+CO,Colorado,2009,D,Bill Ritter,Democrat,2007.0,2011.0
+CO,Colorado,2010,D,Bill Ritter,Democrat,2007.0,2011.0
+CO,Colorado,2011,D,John Hickenlooper,Democrat,2011.0,2015.0
+CO,Colorado,2012,D,John Hickenlooper,Democrat,2011.0,2015.0
+CO,Colorado,2013,D,John Hickenlooper,Democrat,2011.0,2015.0
+CO,Colorado,2014,D,John Hickenlooper,Democrat,2011.0,2015.0
+CO,Colorado,2015,D,John Hickenlooper,Democrat,2015.0,2019.0
+CO,Colorado,2016,D,John Hickenlooper,Democrat,2015.0,2019.0
+CO,Colorado,2017,D,John Hickenlooper,Democrat,2015.0,2019.0
+CO,Colorado,2018,D,John Hickenlooper,Democrat,2015.0,2019.0
+CO,Colorado,2019,D,John Hickenlooper,Democrat,2015.0,2019.0
+CO,Colorado,2020,,,,,
+CO,Colorado,2021,,,,,
+CO,Colorado,2022,,,,,
+CT,Connecticut,1996,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,1997,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,1998,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,1999,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,2000,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,2001,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,2002,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,2003,R,John G. Rowland,Republican,1995.0,2004.0
+CT,Connecticut,2004,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2005,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2006,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2007,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2008,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2009,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2010,R,M. Jodi Rell,Republican,2004.0,2011.0
+CT,Connecticut,2011,D,Dannel Malloy,Democrat,2011.0,2015.0
+CT,Connecticut,2012,D,Dannel Malloy,Democrat,2011.0,2015.0
+CT,Connecticut,2013,D,Dannel Malloy,Democrat,2011.0,2015.0
+CT,Connecticut,2014,D,Dannel Malloy,Democrat,2011.0,2015.0
+CT,Connecticut,2015,D,Dannel Malloy,Democrat,2015.0,2019.0
+CT,Connecticut,2016,D,Dannel Malloy,Democrat,2015.0,2019.0
+CT,Connecticut,2017,D,Dannel Malloy,Democrat,2015.0,2019.0
+CT,Connecticut,2018,D,Dannel Malloy,Democrat,2015.0,2019.0
+CT,Connecticut,2019,D,Dannel Malloy,Democrat,2015.0,2019.0
+CT,Connecticut,2020,,,,,
+CT,Connecticut,2021,,,,,
+CT,Connecticut,2022,,,,,
+DE,Delaware,1996,D,Thomas R. Carper,Democrat,1993.0,2001.0
+DE,Delaware,1997,D,Thomas R. Carper,Democrat,1993.0,2001.0
+DE,Delaware,1998,D,Thomas R. Carper,Democrat,1993.0,2001.0
+DE,Delaware,1999,D,Thomas R. Carper,Democrat,1993.0,2001.0
+DE,Delaware,2000,D,Thomas R. Carper,Democrat,1993.0,2001.0
+DE,Delaware,2001,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2002,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2003,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2004,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2005,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2006,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2007,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2008,D,Ruth Ann Minner,Democrat,2001.0,2009.0
+DE,Delaware,2009,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2010,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2011,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2012,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2013,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2014,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2015,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2016,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2017,D,Jack Markell,Democrat,2009.0,2017.0
+DE,Delaware,2018,,,,,
+DE,Delaware,2019,,,,,
+DE,Delaware,2020,,,,,
+DE,Delaware,2021,,,,,
+DE,Delaware,2022,,,,,
+FL,Florida,1996,D,Lawton Chiles,Democrat,1991.0,1998.0
+FL,Florida,1997,D,Lawton Chiles,Democrat,1991.0,1998.0
+FL,Florida,1998,D,Kenneth Hood Mackay,Democrat,1998.0,1999.0
+FL,Florida,1999,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2000,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2001,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2002,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2003,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2004,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2005,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2006,R,Jeb Bush,Republican,1999.0,2007.0
+FL,Florida,2007,R,Charlie Crist,Republican,2007.0,2011.0
+FL,Florida,2008,R,Charlie Crist,Republican,2007.0,2011.0
+FL,Florida,2009,R,Charlie Crist,Republican,2007.0,2011.0
+FL,Florida,2010,R,Charlie Crist,Republican,2007.0,2011.0
+FL,Florida,2011,R,Rick Scott,Republican,2011.0,2015.0
+FL,Florida,2012,R,Rick Scott,Republican,2011.0,2015.0
+FL,Florida,2013,R,Rick Scott,Republican,2011.0,2015.0
+FL,Florida,2014,R,Rick Scott,Republican,2011.0,2015.0
+FL,Florida,2015,R,Rick Scott,Republican,2015.0,2019.0
+FL,Florida,2016,R,Rick Scott,Republican,2015.0,2019.0
+FL,Florida,2017,R,Rick Scott,Republican,2015.0,2019.0
+FL,Florida,2018,R,Rick Scott,Republican,2015.0,2019.0
+FL,Florida,2019,R,Rick Scott,Republican,2015.0,2019.0
+FL,Florida,2020,,,,,
+FL,Florida,2021,,,,,
+FL,Florida,2022,,,,,
+GA,Georgia,1996,D,Zell Miller,Democrat,1991.0,1999.0
+GA,Georgia,1997,D,Zell Miller,Democrat,1991.0,1999.0
+GA,Georgia,1998,D,Zell Miller,Democrat,1991.0,1999.0
+GA,Georgia,1999,D,Roy E. Barnes,Democrat,1999.0,2003.0
+GA,Georgia,2000,D,Roy E. Barnes,Democrat,1999.0,2003.0
+GA,Georgia,2001,D,Roy E. Barnes,Democrat,1999.0,2003.0
+GA,Georgia,2002,D,Roy E. Barnes,Democrat,1999.0,2003.0
+GA,Georgia,2003,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2004,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2005,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2006,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2007,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2008,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2009,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2010,R,Sonny Perdue,Republican,2003.0,2011.0
+GA,Georgia,2011,R,Nathan Deal,Republican,2011.0,2015.0
+GA,Georgia,2012,R,Nathan Deal,Republican,2011.0,2015.0
+GA,Georgia,2013,R,Nathan Deal,Republican,2011.0,2015.0
+GA,Georgia,2014,R,Nathan Deal,Republican,2011.0,2015.0
+GA,Georgia,2015,R,Nathan Deal,Republican,2015.0,2019.0
+GA,Georgia,2016,R,Nathan Deal,Republican,2015.0,2019.0
+GA,Georgia,2017,R,Nathan Deal,Republican,2015.0,2019.0
+GA,Georgia,2018,R,Nathan Deal,Republican,2015.0,2019.0
+GA,Georgia,2019,R,Nathan Deal,Republican,2015.0,2019.0
+GA,Georgia,2020,,,,,
+GA,Georgia,2021,,,,,
+GA,Georgia,2022,,,,,
+HI,Hawaii,1996,D,Benjamin J. Cayetano,Democrat,1994.0,2002.0
+HI,Hawaii,1997,D,Benjamin J. Cayetano,Democrat,1994.0,2002.0
+HI,Hawaii,1998,D,Benjamin J. Cayetano,Democrat,1994.0,2002.0
+HI,Hawaii,1999,D,Benjamin J. Cayetano,Democrat,1994.0,2002.0
+HI,Hawaii,2000,D,Benjamin J. Cayetano,Democrat,1994.0,2002.0
+HI,Hawaii,2001,D,Benjamin J. Cayetano,Democrat,1994.0,2002.0
+HI,Hawaii,2002,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2003,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2004,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2005,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2006,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2007,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2008,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2009,R,Linda Lingle,Republican,2002.0,2010.0
+HI,Hawaii,2010,D,Neil Abercrombie,Democrat,2010.0,2014.0
+HI,Hawaii,2011,D,Neil Abercrombie,Democrat,2010.0,2014.0
+HI,Hawaii,2012,D,Neil Abercrombie,Democrat,2010.0,2014.0
+HI,Hawaii,2013,D,Neil Abercrombie,Democrat,2010.0,2014.0
+HI,Hawaii,2014,D,Neil Abercrombie,Democrat,2010.0,2014.0
+HI,Hawaii,2015,,,,,
+HI,Hawaii,2016,,,,,
+HI,Hawaii,2017,,,,,
+HI,Hawaii,2018,,,,,
+HI,Hawaii,2019,,,,,
+HI,Hawaii,2020,,,,,
+HI,Hawaii,2021,,,,,
+HI,Hawaii,2022,,,,,
+IA,Iowa,1996,R,Terry E. Branstad,Republican,1983.0,1999.0
+IA,Iowa,1997,R,Terry E. Branstad,Republican,1983.0,1999.0
+IA,Iowa,1998,R,Terry E. Branstad,Republican,1983.0,1999.0
+IA,Iowa,1999,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2000,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2001,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2002,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2003,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2004,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2005,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2006,D,Thomas J. Vilsack,Democrat,1999.0,2007.0
+IA,Iowa,2007,D,Chet Culver,Democrat,2007.0,2011.0
+IA,Iowa,2008,D,Chet Culver,Democrat,2007.0,2011.0
+IA,Iowa,2009,D,Chet Culver,Democrat,2007.0,2011.0
+IA,Iowa,2010,D,Chet Culver,Democrat,2007.0,2011.0
+IA,Iowa,2011,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2012,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2013,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2014,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2015,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2016,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2017,R,Terry E. Branstad,Republican,2011.0,2017.0
+IA,Iowa,2018,,,,,
+IA,Iowa,2019,,,,,
+IA,Iowa,2020,,,,,
+IA,Iowa,2021,,,,,
+IA,Iowa,2022,,,,,
+ID,Idaho,1996,R,Philip E. Batt,Republican,1995.0,1999.0
+ID,Idaho,1997,R,Philip E. Batt,Republican,1995.0,1999.0
+ID,Idaho,1998,R,Philip E. Batt,Republican,1995.0,1999.0
+ID,Idaho,1999,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2000,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2001,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2002,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2003,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2004,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2005,R,Dirk Kempthorne,Republican,1999.0,2006.0
+ID,Idaho,2006,R,James E. Risch,Republican,2006.0,2007.0
+ID,Idaho,2007,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2008,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2009,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2010,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2011,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2012,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2013,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2014,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2015,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2016,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2017,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2018,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2019,R,C.L. “Butch” Otter,Republican,2007.0,2019.0
+ID,Idaho,2020,,,,,
+ID,Idaho,2021,,,,,
+ID,Idaho,2022,,,,,
+IL,Illinois,1996,R,Jim Edgar,Republican,1991.0,1999.0
+IL,Illinois,1997,R,Jim Edgar,Republican,1991.0,1999.0
+IL,Illinois,1998,R,Jim Edgar,Republican,1991.0,1999.0
+IL,Illinois,1999,R,George H. Ryan,Republican,1999.0,2003.0
+IL,Illinois,2000,R,George H. Ryan,Republican,1999.0,2003.0
+IL,Illinois,2001,R,George H. Ryan,Republican,1999.0,2003.0
+IL,Illinois,2002,R,George H. Ryan,Republican,1999.0,2003.0
+IL,Illinois,2003,D,Rod R. Blagojevich,Democrat,2003.0,2009.0
+IL,Illinois,2004,D,Rod R. Blagojevich,Democrat,2003.0,2009.0
+IL,Illinois,2005,D,Rod R. Blagojevich,Democrat,2003.0,2009.0
+IL,Illinois,2006,D,Rod R. Blagojevich,Democrat,2003.0,2009.0
+IL,Illinois,2007,D,Rod R. Blagojevich,Democrat,2003.0,2009.0
+IL,Illinois,2008,D,Rod R. Blagojevich,Democrat,2003.0,2009.0
+IL,Illinois,2009,D,Pat Quinn,Democrat,2009.0,2015.0
+IL,Illinois,2010,D,Pat Quinn,Democrat,2009.0,2015.0
+IL,Illinois,2011,D,Pat Quinn,Democrat,2009.0,2015.0
+IL,Illinois,2012,D,Pat Quinn,Democrat,2009.0,2015.0
+IL,Illinois,2013,D,Pat Quinn,Democrat,2009.0,2015.0
+IL,Illinois,2014,D,Pat Quinn,Democrat,2009.0,2015.0
+IL,Illinois,2015,R,Bruce Rauner,Republican,2015.0,2019.0
+IL,Illinois,2016,R,Bruce Rauner,Republican,2015.0,2019.0
+IL,Illinois,2017,R,Bruce Rauner,Republican,2015.0,2019.0
+IL,Illinois,2018,R,Bruce Rauner,Republican,2015.0,2019.0
+IL,Illinois,2019,R,Bruce Rauner,Republican,2015.0,2019.0
+IL,Illinois,2020,,,,,
+IL,Illinois,2021,,,,,
+IL,Illinois,2022,,,,,
+IN,Indiana,1996,D,Evan Bayh,Democrat,1989.0,1997.0
+IN,Indiana,1997,D,Frank O’Bannon,Democrat,1997.0,2003.0
+IN,Indiana,1998,D,Frank O’Bannon,Democrat,1997.0,2003.0
+IN,Indiana,1999,D,Frank O’Bannon,Democrat,1997.0,2003.0
+IN,Indiana,2000,D,Frank O’Bannon,Democrat,1997.0,2003.0
+IN,Indiana,2001,D,Frank O’Bannon,Democrat,1997.0,2003.0
+IN,Indiana,2002,D,Frank O’Bannon,Democrat,1997.0,2003.0
+IN,Indiana,2003,D,Joseph E. Kernan,Democrat,2003.0,2005.0
+IN,Indiana,2004,D,Joseph E. Kernan,Democrat,2003.0,2005.0
+IN,Indiana,2005,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2006,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2007,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2008,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2009,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2010,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2011,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2012,R,Mitch Daniels,Republican,2005.0,2013.0
+IN,Indiana,2013,R,Mike Pence,Republican,2013.0,2017.0
+IN,Indiana,2014,R,Mike Pence,Republican,2013.0,2017.0
+IN,Indiana,2015,R,Mike Pence,Republican,2013.0,2017.0
+IN,Indiana,2016,R,Mike Pence,Republican,2013.0,2017.0
+IN,Indiana,2017,R,Mike Pence,Republican,2013.0,2017.0
+IN,Indiana,2018,,,,,
+IN,Indiana,2019,,,,,
+IN,Indiana,2020,,,,,
+IN,Indiana,2021,,,,,
+IN,Indiana,2022,,,,,
+KS,Kansas,1996,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,1997,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,1998,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,1999,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,2000,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,2001,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,2002,R,Bill Graves,Republican,1995.0,2003.0
+KS,Kansas,2003,D,Kathleen Sebelius,Democrat,2003.0,2009.0
+KS,Kansas,2004,D,Kathleen Sebelius,Democrat,2003.0,2009.0
+KS,Kansas,2005,D,Kathleen Sebelius,Democrat,2003.0,2009.0
+KS,Kansas,2006,D,Kathleen Sebelius,Democrat,2003.0,2009.0
+KS,Kansas,2007,D,Kathleen Sebelius,Democrat,2003.0,2009.0
+KS,Kansas,2008,D,Kathleen Sebelius,Democrat,2003.0,2009.0
+KS,Kansas,2009,D,Mark Parkinson,Democrat,2009.0,2011.0
+KS,Kansas,2010,D,Mark Parkinson,Democrat,2009.0,2011.0
+KS,Kansas,2011,R,Sam Brownback,Republican,2011.0,2015.0
+KS,Kansas,2012,R,Sam Brownback,Republican,2011.0,2015.0
+KS,Kansas,2013,R,Sam Brownback,Republican,2011.0,2015.0
+KS,Kansas,2014,R,Sam Brownback,Republican,2011.0,2015.0
+KS,Kansas,2015,R,Sam Brownback,Republican,2015.0,2018.0
+KS,Kansas,2016,R,Sam Brownback,Republican,2015.0,2018.0
+KS,Kansas,2017,R,Sam Brownback,Republican,2015.0,2018.0
+KS,Kansas,2018,R,Jeff Colyer,Republican,2018.0,2019.0
+KS,Kansas,2019,R,Jeff Colyer,Republican,2018.0,2019.0
+KS,Kansas,2020,,,,,
+KS,Kansas,2021,,,,,
+KS,Kansas,2022,,,,,
+KY,Kentucky,1996,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,1997,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,1998,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,1999,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,2000,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,2001,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,2002,D,Paul E. Patton,Democrat,1995.0,2003.0
+KY,Kentucky,2003,R,Ernie Fletcher,Republican,2003.0,2007.0
+KY,Kentucky,2004,R,Ernie Fletcher,Republican,2003.0,2007.0
+KY,Kentucky,2005,R,Ernie Fletcher,Republican,2003.0,2007.0
+KY,Kentucky,2006,R,Ernie Fletcher,Republican,2003.0,2007.0
+KY,Kentucky,2007,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2008,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2009,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2010,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2011,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2012,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2013,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2014,D,Steven L. Beshear,Democrat,2007.0,2015.0
+KY,Kentucky,2015,R,Matt Bevin,Republican,2015.0,2019.0
+KY,Kentucky,2016,R,Matt Bevin,Republican,2015.0,2019.0
+KY,Kentucky,2017,R,Matt Bevin,Republican,2015.0,2019.0
+KY,Kentucky,2018,R,Matt Bevin,Republican,2015.0,2019.0
+KY,Kentucky,2019,R,Matt Bevin,Republican,2015.0,2019.0
+KY,Kentucky,2020,,,,,
+KY,Kentucky,2021,,,,,
+KY,Kentucky,2022,,,,,
+LA,Louisiana,1996,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,1997,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,1998,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,1999,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,2000,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,2001,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,2002,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,2003,R,Mike Foster,Republican,1992.0,2004.0
+LA,Louisiana,2004,D,Kathleen Babineaux Blanco,Democrat,2004.0,2008.0
+LA,Louisiana,2005,D,Kathleen Babineaux Blanco,Democrat,2004.0,2008.0
+LA,Louisiana,2006,D,Kathleen Babineaux Blanco,Democrat,2004.0,2008.0
+LA,Louisiana,2007,D,Kathleen Babineaux Blanco,Democrat,2004.0,2008.0
+LA,Louisiana,2008,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2009,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2010,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2011,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2012,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2013,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2014,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2015,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2016,R,Bobby Jindal,Republican,2008.0,2016.0
+LA,Louisiana,2017,,,,,
+LA,Louisiana,2018,,,,,
+LA,Louisiana,2019,,,,,
+LA,Louisiana,2020,,,,,
+LA,Louisiana,2021,,,,,
+LA,Louisiana,2022,,,,,
+MA,Massachusetts,1996,R,William Floyd Weld,Republican,1991.0,1997.0
+MA,Massachusetts,1997,R,Argeo Paul Cellucci,Republican,1997.0,2001.0
+MA,Massachusetts,1998,R,Argeo Paul Cellucci,Republican,1997.0,2001.0
+MA,Massachusetts,1999,R,Argeo Paul Cellucci,Republican,1997.0,2001.0
+MA,Massachusetts,2000,R,Argeo Paul Cellucci,Republican,1997.0,2001.0
+MA,Massachusetts,2001,R,Jane Maria Swift,Republican,2001.0,2003.0
+MA,Massachusetts,2002,R,Jane Maria Swift,Republican,2001.0,2003.0
+MA,Massachusetts,2003,R,Mitt Romney,Republican,2003.0,2007.0
+MA,Massachusetts,2004,R,Mitt Romney,Republican,2003.0,2007.0
+MA,Massachusetts,2005,R,Mitt Romney,Republican,2003.0,2007.0
+MA,Massachusetts,2006,R,Mitt Romney,Republican,2003.0,2007.0
+MA,Massachusetts,2007,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2008,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2009,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2010,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2011,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2012,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2013,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2014,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2015,D,Deval Patrick,Democrat,2007.0,2015.0
+MA,Massachusetts,2016,,,,,
+MA,Massachusetts,2017,,,,,
+MA,Massachusetts,2018,,,,,
+MA,Massachusetts,2019,,,,,
+MA,Massachusetts,2020,,,,,
+MA,Massachusetts,2021,,,,,
+MA,Massachusetts,2022,,,,,
+MD,Maryland,1996,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,1997,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,1998,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,1999,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,2000,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,2001,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,2002,D,Parris N. Glendening,Democrat,1995.0,2003.0
+MD,Maryland,2003,R,Robert L. Ehrlich,Republican,2003.0,2007.0
+MD,Maryland,2004,R,Robert L. Ehrlich,Republican,2003.0,2007.0
+MD,Maryland,2005,R,Robert L. Ehrlich,Republican,2003.0,2007.0
+MD,Maryland,2006,R,Robert L. Ehrlich,Republican,2003.0,2007.0
+MD,Maryland,2007,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2008,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2009,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2010,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2011,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2012,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2013,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2014,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2015,D,Martin O’Malley,Democrat,2007.0,2015.0
+MD,Maryland,2016,,,,,
+MD,Maryland,2017,,,,,
+MD,Maryland,2018,,,,,
+MD,Maryland,2019,,,,,
+MD,Maryland,2020,,,,,
+MD,Maryland,2021,,,,,
+MD,Maryland,2022,,,,,
+ME,Maine,1996,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,1997,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,1998,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,1999,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,2000,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,2001,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,2002,I,Angus S. King,Independent,1995.0,2003.0
+ME,Maine,2003,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2004,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2005,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2006,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2007,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2008,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2009,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2010,D,John E. Baldacci,Democrat,2003.0,2011.0
+ME,Maine,2011,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2012,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2013,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2014,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2015,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2016,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2017,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2018,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2019,R,Paul LePage,Republican,2011.0,2019.0
+ME,Maine,2020,,,,,
+ME,Maine,2021,,,,,
+ME,Maine,2022,,,,,
+MI,Michigan,1996,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,1997,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,1998,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,1999,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,2000,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,2001,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,2002,R,John Engler,Republican,1991.0,2003.0
+MI,Michigan,2003,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2004,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2005,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2006,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2007,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2008,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2009,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2010,D,Jennifer M. Granholm,Democrat,2003.0,2011.0
+MI,Michigan,2011,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2012,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2013,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2014,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2015,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2016,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2017,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2018,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2019,R,Rick Snyder,Republican,2011.0,2019.0
+MI,Michigan,2020,,,,,
+MI,Michigan,2021,,,,,
+MI,Michigan,2022,,,,,
+MN,Minnesota,1996,R,Arne Helge Carlson,Republican,1991.0,1999.0
+MN,Minnesota,1997,R,Arne Helge Carlson,Republican,1991.0,1999.0
+MN,Minnesota,1998,R,Arne Helge Carlson,Republican,1991.0,1999.0
+MN,Minnesota,1999,I,Jesse Ventura,Independent,1999.0,2003.0
+MN,Minnesota,2000,I,Jesse Ventura,Independent,1999.0,2003.0
+MN,Minnesota,2001,I,Jesse Ventura,Independent,1999.0,2003.0
+MN,Minnesota,2002,I,Jesse Ventura,Independent,1999.0,2003.0
+MN,Minnesota,2003,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2004,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2005,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2006,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2007,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2008,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2009,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2010,R,Tim Pawlenty,Republican,2003.0,2011.0
+MN,Minnesota,2011,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2012,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2013,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2014,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2015,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2016,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2017,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2018,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2019,D,Mark Dayton,Democrat,2011.0,2019.0
+MN,Minnesota,2020,,,,,
+MN,Minnesota,2021,,,,,
+MN,Minnesota,2022,,,,,
+MO,Missouri,1996,D,Mel Eugene Carnahan,Democrat,1993.0,2000.0
+MO,Missouri,1997,D,Mel Eugene Carnahan,Democrat,1993.0,2000.0
+MO,Missouri,1998,D,Mel Eugene Carnahan,Democrat,1993.0,2000.0
+MO,Missouri,1999,D,Mel Eugene Carnahan,Democrat,1993.0,2000.0
+MO,Missouri,2000,D,Roger B. Wilson,Democrat,2000.0,2001.0
+MO,Missouri,2001,D,Robert L. Holden,Democrat,2001.0,2005.0
+MO,Missouri,2002,D,Robert L. Holden,Democrat,2001.0,2005.0
+MO,Missouri,2003,D,Robert L. Holden,Democrat,2001.0,2005.0
+MO,Missouri,2004,D,Robert L. Holden,Democrat,2001.0,2005.0
+MO,Missouri,2005,R,Matt Blunt,Republican,2005.0,2009.0
+MO,Missouri,2006,R,Matt Blunt,Republican,2005.0,2009.0
+MO,Missouri,2007,R,Matt Blunt,Republican,2005.0,2009.0
+MO,Missouri,2008,R,Matt Blunt,Republican,2005.0,2009.0
+MO,Missouri,2009,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2010,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2011,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2012,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2013,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2014,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2015,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2016,D,Jeremiah W. (Jay) Nixon,Democrat,2009.0,2017.0
+MO,Missouri,2017,R,Eric Greitens,Republican,2017.0,2018.0
+MO,Missouri,2018,R,Eric Greitens,Republican,2017.0,2018.0
+MO,Missouri,2019,,,,,
+MO,Missouri,2020,,,,,
+MO,Missouri,2021,,,,,
+MO,Missouri,2022,,,,,
+MS,Mississippi,1996,R,Daniel Kirkwood Fordice,Republican,1992.0,2000.0
+MS,Mississippi,1997,R,Daniel Kirkwood Fordice,Republican,1992.0,2000.0
+MS,Mississippi,1998,R,Daniel Kirkwood Fordice,Republican,1992.0,2000.0
+MS,Mississippi,1999,R,Daniel Kirkwood Fordice,Republican,1992.0,2000.0
+MS,Mississippi,2000,D,David Ronald “Ronnie” Musgrove,Democrat,2000.0,2004.0
+MS,Mississippi,2001,D,David Ronald “Ronnie” Musgrove,Democrat,2000.0,2004.0
+MS,Mississippi,2002,D,David Ronald “Ronnie” Musgrove,Democrat,2000.0,2004.0
+MS,Mississippi,2003,D,David Ronald “Ronnie” Musgrove,Democrat,2000.0,2004.0
+MS,Mississippi,2004,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2005,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2006,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2007,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2008,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2009,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2010,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2011,R,Haley Barbour,Republican,2004.0,2012.0
+MS,Mississippi,2012,R,Phil Bryant,Republican,2012.0,2016.0
+MS,Mississippi,2013,R,Phil Bryant,Republican,2012.0,2016.0
+MS,Mississippi,2014,R,Phil Bryant,Republican,2012.0,2016.0
+MS,Mississippi,2015,R,Phil Bryant,Republican,2012.0,2016.0
+MS,Mississippi,2016,R,Phil Bryant,Republican,2016.0,2020.0
+MS,Mississippi,2017,R,Phil Bryant,Republican,2016.0,2020.0
+MS,Mississippi,2018,R,Phil Bryant,Republican,2016.0,2020.0
+MS,Mississippi,2019,R,Phil Bryant,Republican,2016.0,2020.0
+MS,Mississippi,2020,R,Phil Bryant,Republican,2016.0,2020.0
+MS,Mississippi,2021,,,,,
+MS,Mississippi,2022,,,,,
+MT,Montana,1996,R,Marc Racicot,Republican,1993.0,2001.0
+MT,Montana,1997,R,Marc Racicot,Republican,1993.0,2001.0
+MT,Montana,1998,R,Marc Racicot,Republican,1993.0,2001.0
+MT,Montana,1999,R,Marc Racicot,Republican,1993.0,2001.0
+MT,Montana,2000,R,Marc Racicot,Republican,1993.0,2001.0
+MT,Montana,2001,R,Judy Martz,Republican,2001.0,2005.0
+MT,Montana,2002,R,Judy Martz,Republican,2001.0,2005.0
+MT,Montana,2003,R,Judy Martz,Republican,2001.0,2005.0
+MT,Montana,2004,R,Judy Martz,Republican,2001.0,2005.0
+MT,Montana,2005,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2006,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2007,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2008,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2009,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2010,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2011,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2012,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2013,D,Brian Schweitzer,Democrat,2005.0,2013.0
+MT,Montana,2014,,,,,
+MT,Montana,2015,,,,,
+MT,Montana,2016,,,,,
+MT,Montana,2017,,,,,
+MT,Montana,2018,,,,,
+MT,Montana,2019,,,,,
+MT,Montana,2020,,,,,
+MT,Montana,2021,,,,,
+MT,Montana,2022,,,,,
+NC,North Carolina,1996,D,James B. Hunt,Democrat,1993.0,2001.0
+NC,North Carolina,1997,D,James B. Hunt,Democrat,1993.0,2001.0
+NC,North Carolina,1998,D,James B. Hunt,Democrat,1993.0,2001.0
+NC,North Carolina,1999,D,James B. Hunt,Democrat,1993.0,2001.0
+NC,North Carolina,2000,D,James B. Hunt,Democrat,1993.0,2001.0
+NC,North Carolina,2001,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2002,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2003,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2004,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2005,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2006,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2007,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2008,D,Michael F. Easley,Democrat,2001.0,2009.0
+NC,North Carolina,2009,D,Bev Perdue,Democrat,2009.0,2013.0
+NC,North Carolina,2010,D,Bev Perdue,Democrat,2009.0,2013.0
+NC,North Carolina,2011,D,Bev Perdue,Democrat,2009.0,2013.0
+NC,North Carolina,2012,D,Bev Perdue,Democrat,2009.0,2013.0
+NC,North Carolina,2013,R,Pat McCrory,Republican,2013.0,2016.0
+NC,North Carolina,2014,R,Pat McCrory,Republican,2013.0,2016.0
+NC,North Carolina,2015,R,Pat McCrory,Republican,2013.0,2016.0
+NC,North Carolina,2016,R,Pat McCrory,Republican,2013.0,2016.0
+NC,North Carolina,2017,,,,,
+NC,North Carolina,2018,,,,,
+NC,North Carolina,2019,,,,,
+NC,North Carolina,2020,,,,,
+NC,North Carolina,2021,,,,,
+NC,North Carolina,2022,,,,,
+ND,North Dakota,1996,R,Edward Thomas Schafer,Republican,1992.0,2000.0
+ND,North Dakota,1997,R,Edward Thomas Schafer,Republican,1992.0,2000.0
+ND,North Dakota,1998,R,Edward Thomas Schafer,Republican,1992.0,2000.0
+ND,North Dakota,1999,R,Edward Thomas Schafer,Republican,1992.0,2000.0
+ND,North Dakota,2000,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2001,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2002,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2003,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2004,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2005,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2006,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2007,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2008,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2009,R,John Hoeven,Republican,2000.0,2010.0
+ND,North Dakota,2010,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2011,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2012,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2013,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2014,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2015,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2016,,Jack Dalrymple,,2010.0,2016.0
+ND,North Dakota,2017,,,,,
+ND,North Dakota,2018,,,,,
+ND,North Dakota,2019,,,,,
+ND,North Dakota,2020,,,,,
+ND,North Dakota,2021,,,,,
+ND,North Dakota,2022,,,,,
+NE,Nebraska,1996,D,E. Benjamin Nelson,Democrat,1991.0,1999.0
+NE,Nebraska,1997,D,E. Benjamin Nelson,Democrat,1991.0,1999.0
+NE,Nebraska,1998,D,E. Benjamin Nelson,Democrat,1991.0,1999.0
+NE,Nebraska,1999,R,Mike Johanns,Republican,1999.0,2005.0
+NE,Nebraska,2000,R,Mike Johanns,Republican,1999.0,2005.0
+NE,Nebraska,2001,R,Mike Johanns,Republican,1999.0,2005.0
+NE,Nebraska,2002,R,Mike Johanns,Republican,1999.0,2005.0
+NE,Nebraska,2003,R,Mike Johanns,Republican,1999.0,2005.0
+NE,Nebraska,2004,R,Mike Johanns,Republican,1999.0,2005.0
+NE,Nebraska,2005,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2006,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2007,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2008,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2009,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2010,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2011,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2012,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2013,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2014,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2015,R,Dave Heineman,Republican,2005.0,2015.0
+NE,Nebraska,2016,,,,,
+NE,Nebraska,2017,,,,,
+NE,Nebraska,2018,,,,,
+NE,Nebraska,2019,,,,,
+NE,Nebraska,2020,,,,,
+NE,Nebraska,2021,,,,,
+NE,Nebraska,2022,,,,,
+NH,New Hampshire,1996,R,Stephen Merrill,Republican,1993.0,1997.0
+NH,New Hampshire,1997,D,Jeanne Shaheen,Democrat,1997.0,2003.0
+NH,New Hampshire,1998,D,Jeanne Shaheen,Democrat,1997.0,2003.0
+NH,New Hampshire,1999,D,Jeanne Shaheen,Democrat,1997.0,2003.0
+NH,New Hampshire,2000,D,Jeanne Shaheen,Democrat,1997.0,2003.0
+NH,New Hampshire,2001,D,Jeanne Shaheen,Democrat,1997.0,2003.0
+NH,New Hampshire,2002,D,Jeanne Shaheen,Democrat,1997.0,2003.0
+NH,New Hampshire,2003,R,Craig Benson,Republican,2003.0,2005.0
+NH,New Hampshire,2004,R,Craig Benson,Republican,2003.0,2005.0
+NH,New Hampshire,2005,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2006,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2007,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2008,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2009,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2010,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2011,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2012,D,John Lynch,Democrat,2005.0,2013.0
+NH,New Hampshire,2013,D,Maggie Hassan,Democrat,2013.0,2017.0
+NH,New Hampshire,2014,D,Maggie Hassan,Democrat,2013.0,2017.0
+NH,New Hampshire,2015,D,Maggie Hassan,Democrat,2013.0,2017.0
+NH,New Hampshire,2016,D,Maggie Hassan,Democrat,2013.0,2017.0
+NH,New Hampshire,2017,R,Chuck Morse,Republican,2017.0,2017.0
+NH,New Hampshire,2018,,,,,
+NH,New Hampshire,2019,,,,,
+NH,New Hampshire,2020,,,,,
+NH,New Hampshire,2021,,,,,
+NH,New Hampshire,2022,,,,,
+NJ,New Jersey,1996,R,Christine Todd Whitman,Republican,1994.0,2001.0
+NJ,New Jersey,1997,R,Christine Todd Whitman,Republican,1994.0,2001.0
+NJ,New Jersey,1998,R,Christine Todd Whitman,Republican,1994.0,2001.0
+NJ,New Jersey,1999,R,Christine Todd Whitman,Republican,1994.0,2001.0
+NJ,New Jersey,2000,R,Christine Todd Whitman,Republican,1994.0,2001.0
+NJ,New Jersey,2001,R,Donald T. DiFrancesco,Republican,2001.0,2002.0
+NJ,New Jersey,2002,,,,,
+NJ,New Jersey,2003,D,James E. McGreevey,Democrat,2002.0,2004.0
+NJ,New Jersey,2004,D,James E. McGreevey,Democrat,2002.0,2004.0
+NJ,New Jersey,2005,,,,,
+NJ,New Jersey,2006,D,Jon Corzine,Democrat,2006.0,2010.0
+NJ,New Jersey,2007,D,Jon Corzine,Democrat,2006.0,2010.0
+NJ,New Jersey,2008,D,Jon Corzine,Democrat,2006.0,2010.0
+NJ,New Jersey,2009,D,Jon Corzine,Democrat,2006.0,2010.0
+NJ,New Jersey,2010,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2011,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2012,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2013,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2014,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2015,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2016,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2017,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2018,R,Christopher Christie,Republican,2010.0,2018.0
+NJ,New Jersey,2019,,,,,
+NJ,New Jersey,2020,,,,,
+NJ,New Jersey,2021,,,,,
+NJ,New Jersey,2022,,,,,
+NM,New Mexico,1996,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,1997,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,1998,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,1999,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,2000,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,2001,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,2002,R,Gary E. Johnson,Republican,1995.0,2003.0
+NM,New Mexico,2003,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2004,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2005,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2006,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2007,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2008,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2009,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2010,D,Bill Richardson,Democrat,2003.0,2011.0
+NM,New Mexico,2011,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2012,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2013,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2014,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2015,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2016,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2017,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2018,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2019,R,Susana Martinez,Republican,2011.0,2019.0
+NM,New Mexico,2020,,,,,
+NM,New Mexico,2021,,,,,
+NM,New Mexico,2022,,,,,
+NV,Nevada,1996,D,Bob Miller,Democrat,1989.0,1999.0
+NV,Nevada,1997,D,Bob Miller,Democrat,1989.0,1999.0
+NV,Nevada,1998,D,Bob Miller,Democrat,1989.0,1999.0
+NV,Nevada,1999,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2000,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2001,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2002,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2003,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2004,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2005,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2006,R,Kenny Guinn,Republican,1999.0,2007.0
+NV,Nevada,2007,R,Jim Gibbons,Republican,2007.0,2011.0
+NV,Nevada,2008,R,Jim Gibbons,Republican,2007.0,2011.0
+NV,Nevada,2009,R,Jim Gibbons,Republican,2007.0,2011.0
+NV,Nevada,2010,R,Jim Gibbons,Republican,2007.0,2011.0
+NV,Nevada,2011,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2012,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2013,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2014,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2015,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2016,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2017,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2018,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2019,R,Brian Sandoval,Republican,2011.0,2019.0
+NV,Nevada,2020,,,,,
+NV,Nevada,2021,,,,,
+NV,Nevada,2022,,,,,
+NY,New York,1996,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,1997,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,1998,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,1999,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2000,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2001,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2002,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2003,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2004,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2005,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2006,R,George E. Pataki,Republican,1995.0,2007.0
+NY,New York,2007,D,Eliot Spitzer,Democrat,2007.0,2008.0
+NY,New York,2008,D,David A. Paterson,Democrat,2008.0,2011.0
+NY,New York,2009,D,David A. Paterson,Democrat,2008.0,2011.0
+NY,New York,2010,D,David A. Paterson,Democrat,2008.0,2011.0
+NY,New York,2011,D,David A. Paterson,Democrat,2008.0,2011.0
+NY,New York,2012,,,,,
+NY,New York,2013,,,,,
+NY,New York,2014,,,,,
+NY,New York,2015,,,,,
+NY,New York,2016,,,,,
+NY,New York,2017,,,,,
+NY,New York,2018,,,,,
+NY,New York,2019,,,,,
+NY,New York,2020,,,,,
+NY,New York,2021,,,,,
+NY,New York,2022,,,,,
+OH,Ohio,1996,R,George V. Voinovich,Republican,1991.0,1998.0
+OH,Ohio,1997,R,George V. Voinovich,Republican,1991.0,1998.0
+OH,Ohio,1998,R,Nancy P. Hollister,Republican,1998.0,1999.0
+OH,Ohio,1999,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2000,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2001,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2002,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2003,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2004,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2005,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2006,R,Bob Taft,Republican,1999.0,2007.0
+OH,Ohio,2007,D,Ted Strickland,Democrat,2007.0,2011.0
+OH,Ohio,2008,D,Ted Strickland,Democrat,2007.0,2011.0
+OH,Ohio,2009,D,Ted Strickland,Democrat,2007.0,2011.0
+OH,Ohio,2010,D,Ted Strickland,Democrat,2007.0,2011.0
+OH,Ohio,2011,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2012,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2013,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2014,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2015,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2016,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2017,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2018,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2019,R,John Kasich,Republican,2011.0,2019.0
+OH,Ohio,2020,,,,,
+OH,Ohio,2021,,,,,
+OH,Ohio,2022,,,,,
+OK,Oklahoma,1996,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,1997,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,1998,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,1999,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,2000,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,2001,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,2002,R,Francis Anthony Keating,Republican,1995.0,2003.0
+OK,Oklahoma,2003,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2004,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2005,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2006,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2007,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2008,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2009,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2010,D,Brad Henry,Democrat,2003.0,2011.0
+OK,Oklahoma,2011,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2012,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2013,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2014,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2015,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2016,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2017,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2018,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2019,R,Mary Fallin,Republican,2011.0,2019.0
+OK,Oklahoma,2020,,,,,
+OK,Oklahoma,2021,,,,,
+OK,Oklahoma,2022,,,,,
+OR,Oregon,1996,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,1997,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,1998,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,1999,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,2000,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,2001,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,2002,D,John A. Kitzhaber,Democrat,1995.0,2003.0
+OR,Oregon,2003,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2004,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2005,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2006,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2007,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2008,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2009,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2010,D,Ted Kulongoski,Democrat,2003.0,2011.0
+OR,Oregon,2011,D,John A. Kitzhaber,Democrat,2011.0,2015.0
+OR,Oregon,2012,D,John A. Kitzhaber,Democrat,2011.0,2015.0
+OR,Oregon,2013,D,John A. Kitzhaber,Democrat,2011.0,2015.0
+OR,Oregon,2014,D,John A. Kitzhaber,Democrat,2011.0,2015.0
+OR,Oregon,2015,D,John A. Kitzhaber,Democrat,2011.0,2015.0
+OR,Oregon,2016,,,,,
+OR,Oregon,2017,,,,,
+OR,Oregon,2018,,,,,
+OR,Oregon,2019,,,,,
+OR,Oregon,2020,,,,,
+OR,Oregon,2021,,,,,
+OR,Oregon,2022,,,,,
+PA,Pennsylvania,1996,R,Tom Ridge,Republican,1995.0,2001.0
+PA,Pennsylvania,1997,R,Tom Ridge,Republican,1995.0,2001.0
+PA,Pennsylvania,1998,R,Tom Ridge,Republican,1995.0,2001.0
+PA,Pennsylvania,1999,R,Tom Ridge,Republican,1995.0,2001.0
+PA,Pennsylvania,2000,R,Tom Ridge,Republican,1995.0,2001.0
+PA,Pennsylvania,2001,R,Mark Schweiker,Republican,2001.0,2003.0
+PA,Pennsylvania,2002,R,Mark Schweiker,Republican,2001.0,2003.0
+PA,Pennsylvania,2003,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2004,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2005,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2006,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2007,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2008,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2009,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2010,D,Edward G. Rendell,Democrat,2003.0,2011.0
+PA,Pennsylvania,2011,R,Tom Corbett,Republican,2011.0,2015.0
+PA,Pennsylvania,2012,R,Tom Corbett,Republican,2011.0,2015.0
+PA,Pennsylvania,2013,R,Tom Corbett,Republican,2011.0,2015.0
+PA,Pennsylvania,2014,R,Tom Corbett,Republican,2011.0,2015.0
+PA,Pennsylvania,2015,R,Tom Corbett,Republican,2011.0,2015.0
+PA,Pennsylvania,2016,,,,,
+PA,Pennsylvania,2017,,,,,
+PA,Pennsylvania,2018,,,,,
+PA,Pennsylvania,2019,,,,,
+PA,Pennsylvania,2020,,,,,
+PA,Pennsylvania,2021,,,,,
+PA,Pennsylvania,2022,,,,,
+RI,Rhode Island,1996,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,1997,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,1998,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,1999,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,2000,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,2001,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,2002,R,Lincoln Almond,Republican,1995.0,2003.0
+RI,Rhode Island,2003,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2004,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2005,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2006,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2007,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2008,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2009,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2010,R,Don Carcieri,Republican,2003.0,2011.0
+RI,Rhode Island,2011,D,Lincoln Chafee,Democrat,2011.0,2015.0
+RI,Rhode Island,2012,D,Lincoln Chafee,Democrat,2011.0,2015.0
+RI,Rhode Island,2013,D,Lincoln Chafee,Democrat,2011.0,2015.0
+RI,Rhode Island,2014,D,Lincoln Chafee,Democrat,2011.0,2015.0
+RI,Rhode Island,2015,D,Lincoln Chafee,Democrat,2011.0,2015.0
+RI,Rhode Island,2016,,,,,
+RI,Rhode Island,2017,,,,,
+RI,Rhode Island,2018,,,,,
+RI,Rhode Island,2019,,,,,
+RI,Rhode Island,2020,,,,,
+RI,Rhode Island,2021,,,,,
+RI,Rhode Island,2022,,,,,
+SC,South Carolina,1996,R,David M. Beasley,Republican,1995.0,1999.0
+SC,South Carolina,1997,R,David M. Beasley,Republican,1995.0,1999.0
+SC,South Carolina,1998,R,David M. Beasley,Republican,1995.0,1999.0
+SC,South Carolina,1999,D,Jim Hodges,Democrat,1999.0,2003.0
+SC,South Carolina,2000,D,Jim Hodges,Democrat,1999.0,2003.0
+SC,South Carolina,2001,D,Jim Hodges,Democrat,1999.0,2003.0
+SC,South Carolina,2002,D,Jim Hodges,Democrat,1999.0,2003.0
+SC,South Carolina,2003,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2004,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2005,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2006,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2007,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2008,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2009,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2010,R,Mark Sanford,Republican,2003.0,2011.0
+SC,South Carolina,2011,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2012,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2013,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2014,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2015,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2016,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2017,R,Nikki R. Haley,Republican,2011.0,2017.0
+SC,South Carolina,2018,,,,,
+SC,South Carolina,2019,,,,,
+SC,South Carolina,2020,,,,,
+SC,South Carolina,2021,,,,,
+SC,South Carolina,2022,,,,,
+SD,South Dakota,1996,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,1997,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,1998,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,1999,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,2000,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,2001,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,2002,R,William J. Janklow,Republican,1995.0,2003.0
+SD,South Dakota,2003,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2004,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2005,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2006,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2007,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2008,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2009,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2010,R,Mike Rounds,Republican,2003.0,2011.0
+SD,South Dakota,2011,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2012,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2013,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2014,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2015,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2016,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2017,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2018,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2019,R,Dennis Daugaard,Republican,2011.0,2019.0
+SD,South Dakota,2020,,,,,
+SD,South Dakota,2021,,,,,
+SD,South Dakota,2022,,,,,
+TN,Tennessee,1996,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,1997,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,1998,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,1999,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,2000,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,2001,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,2002,R,Don Sundquist,Republican,1995.0,2003.0
+TN,Tennessee,2003,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2004,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2005,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2006,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2007,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2008,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2009,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2010,D,Phil Bredesen,Democrat,2003.0,2011.0
+TN,Tennessee,2011,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2012,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2013,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2014,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2015,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2016,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2017,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2018,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2019,R,Bill Haslam,Republican,2011.0,2019.0
+TN,Tennessee,2020,,,,,
+TN,Tennessee,2021,,,,,
+TN,Tennessee,2022,,,,,
+TX,Texas,1996,R,George W. Bush,Republican,1995.0,2000.0
+TX,Texas,1997,R,George W. Bush,Republican,1995.0,2000.0
+TX,Texas,1998,R,George W. Bush,Republican,1995.0,2000.0
+TX,Texas,1999,R,George W. Bush,Republican,1995.0,2000.0
+TX,Texas,2000,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2001,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2002,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2003,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2004,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2005,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2006,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2007,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2008,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2009,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2010,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2011,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2012,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2013,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2014,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2015,R,Rick Perry,Republican,2000.0,2015.0
+TX,Texas,2016,,,,,
+TX,Texas,2017,,,,,
+TX,Texas,2018,,,,,
+TX,Texas,2019,,,,,
+TX,Texas,2020,,,,,
+TX,Texas,2021,,,,,
+TX,Texas,2022,,,,,
+UT,Utah,1996,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,1997,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,1998,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,1999,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,2000,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,2001,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,2002,R,Michael Okerlund Leavitt,Republican,1993.0,2003.0
+UT,Utah,2003,R,Olene Smith Walker,Republican,2003.0,2005.0
+UT,Utah,2004,R,Olene Smith Walker,Republican,2003.0,2005.0
+UT,Utah,2005,R,Jon Huntsman,Republican,2005.0,2009.0
+UT,Utah,2006,R,Jon Huntsman,Republican,2005.0,2009.0
+UT,Utah,2007,R,Jon Huntsman,Republican,2005.0,2009.0
+UT,Utah,2008,R,Jon Huntsman,Republican,2005.0,2009.0
+UT,Utah,2009,R,Jon Huntsman,Republican,2005.0,2009.0
+UT,Utah,2010,,,,,
+UT,Utah,2011,,,,,
+UT,Utah,2012,,,,,
+UT,Utah,2013,,,,,
+UT,Utah,2014,,,,,
+UT,Utah,2015,,,,,
+UT,Utah,2016,,,,,
+UT,Utah,2017,,,,,
+UT,Utah,2018,,,,,
+UT,Utah,2019,,,,,
+UT,Utah,2020,,,,,
+UT,Utah,2021,,,,,
+UT,Utah,2022,,,,,
+VA,Virginia,1996,R,George Allen,Republican,1994.0,1998.0
+VA,Virginia,1997,R,George Allen,Republican,1994.0,1998.0
+VA,Virginia,1998,R,James S. Gilmore,Republican,1998.0,2002.0
+VA,Virginia,1999,R,James S. Gilmore,Republican,1998.0,2002.0
+VA,Virginia,2000,R,James S. Gilmore,Republican,1998.0,2002.0
+VA,Virginia,2001,R,James S. Gilmore,Republican,1998.0,2002.0
+VA,Virginia,2002,D,Mark R. Warner,Democrat,2002.0,2006.0
+VA,Virginia,2003,D,Mark R. Warner,Democrat,2002.0,2006.0
+VA,Virginia,2004,D,Mark R. Warner,Democrat,2002.0,2006.0
+VA,Virginia,2005,D,Mark R. Warner,Democrat,2002.0,2006.0
+VA,Virginia,2006,D,Tim Kaine,Democrat,2006.0,2010.0
+VA,Virginia,2007,D,Tim Kaine,Democrat,2006.0,2010.0
+VA,Virginia,2008,D,Tim Kaine,Democrat,2006.0,2010.0
+VA,Virginia,2009,D,Tim Kaine,Democrat,2006.0,2010.0
+VA,Virginia,2010,R,Robert McDonnell,Republican,2010.0,2014.0
+VA,Virginia,2011,R,Robert McDonnell,Republican,2010.0,2014.0
+VA,Virginia,2012,R,Robert McDonnell,Republican,2010.0,2014.0
+VA,Virginia,2013,R,Robert McDonnell,Republican,2010.0,2014.0
+VA,Virginia,2014,D,Terry McAuliffe,Democrat,2014.0,2018.0
+VA,Virginia,2015,D,Terry McAuliffe,Democrat,2014.0,2018.0
+VA,Virginia,2016,D,Terry McAuliffe,Democrat,2014.0,2018.0
+VA,Virginia,2017,D,Terry McAuliffe,Democrat,2014.0,2018.0
+VA,Virginia,2018,D,Terry McAuliffe,Democrat,2014.0,2018.0
+VA,Virginia,2019,,,,,
+VA,Virginia,2020,,,,,
+VA,Virginia,2021,,,,,
+VA,Virginia,2022,,,,,
+VT,Vermont,1996,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,1997,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,1998,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,1999,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,2000,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,2001,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,2002,D,Howard Dean,Democrat,1991.0,2003.0
+VT,Vermont,2003,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2004,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2005,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2006,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2007,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2008,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2009,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2010,R,Jim Douglas,Republican,2003.0,2011.0
+VT,Vermont,2011,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2012,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2013,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2014,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2015,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2016,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2017,D,Peter Shumlin,Democrat,2011.0,2017.0
+VT,Vermont,2018,,,,,
+VT,Vermont,2019,,,,,
+VT,Vermont,2020,,,,,
+VT,Vermont,2021,,,,,
+VT,Vermont,2022,,,,,
+WA,Washington,1996,D,Michael Lowry,Democrat,1993.0,1997.0
+WA,Washington,1997,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,1998,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,1999,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,2000,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,2001,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,2002,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,2003,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,2004,D,Gary Locke,Democrat,1997.0,2005.0
+WA,Washington,2005,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2006,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2007,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2008,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2009,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2010,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2011,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2012,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2013,D,Chris Gregoire,Democrat,2005.0,2013.0
+WA,Washington,2014,,,,,
+WA,Washington,2015,,,,,
+WA,Washington,2016,,,,,
+WA,Washington,2017,,,,,
+WA,Washington,2018,,,,,
+WA,Washington,2019,,,,,
+WA,Washington,2020,,,,,
+WA,Washington,2021,,,,,
+WA,Washington,2022,,,,,
+WI,Wisconsin,1996,R,Tommy G. Thompson,Republican,1987.0,2001.0
+WI,Wisconsin,1997,R,Tommy G. Thompson,Republican,1987.0,2001.0
+WI,Wisconsin,1998,R,Tommy G. Thompson,Republican,1987.0,2001.0
+WI,Wisconsin,1999,R,Tommy G. Thompson,Republican,1987.0,2001.0
+WI,Wisconsin,2000,R,Tommy G. Thompson,Republican,1987.0,2001.0
+WI,Wisconsin,2001,R,Scott McCallum,Republican,2001.0,2003.0
+WI,Wisconsin,2002,R,Scott McCallum,Republican,2001.0,2003.0
+WI,Wisconsin,2003,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2004,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2005,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2006,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2007,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2008,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2009,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2010,D,Jim Doyle,Democrat,2003.0,2011.0
+WI,Wisconsin,2011,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2012,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2013,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2014,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2015,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2016,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2017,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2018,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2019,R,Scott Walker,Republican,2011.0,2019.0
+WI,Wisconsin,2020,,,,,
+WI,Wisconsin,2021,,,,,
+WI,Wisconsin,2022,,,,,
+WV,West Virginia,1996,D,Gaston Caperton,Democrat,1989.0,1997.0
+WV,West Virginia,1997,R,Cecil H. Underwood,Republican,1997.0,2001.0
+WV,West Virginia,1998,R,Cecil H. Underwood,Republican,1997.0,2001.0
+WV,West Virginia,1999,R,Cecil H. Underwood,Republican,1997.0,2001.0
+WV,West Virginia,2000,R,Cecil H. Underwood,Republican,1997.0,2001.0
+WV,West Virginia,2001,D,Bob Wise,Democrat,2001.0,2005.0
+WV,West Virginia,2002,D,Bob Wise,Democrat,2001.0,2005.0
+WV,West Virginia,2003,D,Bob Wise,Democrat,2001.0,2005.0
+WV,West Virginia,2004,D,Bob Wise,Democrat,2001.0,2005.0
+WV,West Virginia,2005,D,Joe Manchin III,Democrat,2005.0,2010.0
+WV,West Virginia,2006,D,Joe Manchin III,Democrat,2005.0,2010.0
+WV,West Virginia,2007,D,Joe Manchin III,Democrat,2005.0,2010.0
+WV,West Virginia,2008,D,Joe Manchin III,Democrat,2005.0,2010.0
+WV,West Virginia,2009,D,Joe Manchin III,Democrat,2005.0,2010.0
+WV,West Virginia,2010,D,Joe Manchin III,Democrat,2005.0,2010.0
+WV,West Virginia,2011,,,,,
+WV,West Virginia,2012,,,,,
+WV,West Virginia,2013,,,,,
+WV,West Virginia,2014,,,,,
+WV,West Virginia,2015,D,Earl Ray Tomblin,Democrat,2015.0,2017.0
+WV,West Virginia,2016,D,Earl Ray Tomblin,Democrat,2015.0,2017.0
+WV,West Virginia,2017,D,Earl Ray Tomblin,Democrat,2015.0,2017.0
+WV,West Virginia,2018,,,,,
+WV,West Virginia,2019,,,,,
+WV,West Virginia,2020,,,,,
+WV,West Virginia,2021,,,,,
+WV,West Virginia,2022,,,,,
+WY,Wyoming,1996,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,1997,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,1998,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,1999,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,2000,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,2001,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,2002,R,Jim Geringer,Republican,1995.0,2003.0
+WY,Wyoming,2003,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2004,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2005,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2006,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2007,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2008,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2009,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2010,D,Dave Freudenthal,Democrat,2003.0,2011.0
+WY,Wyoming,2011,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2012,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2013,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2014,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2015,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2016,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2017,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2018,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2019,R,Matthew Mead,Republican,2011.0,2019.0
+WY,Wyoming,2020,,,,,
+WY,Wyoming,2021,,,,,
+WY,Wyoming,2022,,,,,

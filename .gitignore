@@ -39,6 +39,7 @@ npm-debug.log*
 # Secrets, never tracked
 .env
 .env.*
+!.env.example
 *.pem
 *.p12
 *.pfx
