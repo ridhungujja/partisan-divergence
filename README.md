@@ -17,6 +17,7 @@ using it.
 
 **Start here:**
 [CONCERNS.md](CONCERNS.md) for what needs a decision,
+[DISCLOSURE.md](DISCLOSURE.md) for what the agent decided and the AI disclosure,
 [LITERATURE.md](LITERATURE.md) for what is already published (the core
 hypothesis is taken),
 [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) for the plan,

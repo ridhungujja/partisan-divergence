@@ -42,6 +42,12 @@ I did not pick one for you, and I deliberately did not run a single regression,
 because an estimate I chose the specification for is much harder to un-own than
 a dataset.
 
+**See [DISCLOSURE.md](DISCLOSURE.md).** It inventories every decision the agent
+made, split into what is embedded in the data (16 items, reversible only by
+rebuilding) and what is only a proposal (8 items, reversible at zero cost), with
+three draft disclosure texts and the four steps that make "the author designed
+the analysis" true again. It is a markup document, not a read-once one.
+
 ## 2. Competition and venue eligibility
 
 I do not know the AI rules for whatever you are aiming this at, and I am not
