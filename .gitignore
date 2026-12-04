@@ -1,0 +1,58 @@
+# --- partisan-divergence ---
+# Written before the first commit, so none of this ever enters history.
+
+# Raw downloads: 25 MB, third-party, and fully reproducible.
+# Rebuild with: python -I src/00_download/download_sources.py
+data/raw/
+data/interim/
+
+# Processed panels: the CSVs ARE the deliverable and are tracked.
+# Parquet is the same data in a rebuildable binary form, so keep it out of git.
+data/processed/*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+._*
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Secrets, never tracked
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*_key
+*_rsa
+credentials.json
+service-account*.json
+.claude/settings.local.json
+
+# Archives and bulk media
+*.zip
+*.tar.gz
+
+# Editor
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,5 @@
+# Stage 0 and Stage 1 (Python side). Models move to R at Stage 3.
+pandas>=2.2
+pyarrow>=16
+matplotlib>=3.8
+certifi>=2024.2

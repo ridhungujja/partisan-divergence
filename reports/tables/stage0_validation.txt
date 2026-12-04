@@ -1,0 +1,61 @@
+======================================================================
+STAGE 0 VALIDATION REPORT
+======================================================================
+
+source: data/raw/shor_mccarty/shor_mccarty_aggregate_1993_2022_jan2025.tab
+raw shape: 1500 rows x 37 cols
+reshaped to long: 3000 rows (= 1500 state-years x 2 chambers)
+
+dropping 270 chamber-years with no ideology data at all
+  (ragged roll-call availability, plus Nebraska's nonexistent lower house)
+  worst affected: {'NE': 33, 'KY': 18, 'ND': 10, 'MT': 8, 'OR': 8, 'NV': 8}
+  remaining: 2730 chamber-year observations
+
+Nebraska: 27 rows relabelled 'unicameral'
+  flagged party_affiliation_informal=True (NE legislature is officially
+  nonpartisan; Shor-McCarty uses informal affiliations from Seth Masket)
+
+majority party inferred: {'R': 1460, 'D': 1268, <NA>: 2}
+  0 unmatched, 0 ambiguous
+
+state-year panel: 1387 rows, 50 states, 1993-2022
+  divided legislature: 207 of 1341 state-years with both chambers measured (15.4%)
+
+======================================================================
+CHECKPOINTS (external validation, not internal consistency)
+======================================================================
+
+[1] California most polarized lower chamber?
+    CA rank 1 of 49 (mean 2.77); least: RI (0.28)
+    top 5: ['CA 2.77', 'CO 2.41', 'AZ 2.33', 'WA 2.26', 'NM 2.17']
+    PASS
+
+[2] Known chamber flips reproduce?
+    TX 2002 house   expected D, got D  PASS  <- Craddick became first R speaker since Reconstruction in 2003
+    TX 2003 house   expected R, got R  PASS
+    VA 2019 house   expected R, got R  PASS  <- Democrats took both VA chambers in Nov 2019
+    VA 2020 house   expected D, got D  PASS
+    WI 2010 senate  expected D, got D  PASS  <- 2010 Republican wave flipped WI
+    WI 2011 senate  expected R, got R  PASS
+
+[3] Polarization is a distance, so it must be non-negative
+    negative values: 0
+    PASS
+
+[4] Are D medians always to the left of R medians?
+    crossed chamber-years (D median right of R median): 0
+
+[5] Panel balance
+    chamber-years: 2730
+    expected if fully balanced: 2970 (50 states x 30 years x 2 chambers, less NE's absent house)
+    coverage: 91.9%
+    thinnest years: {1993: 21, 1994: 22, 1995: 38}
+
+======================================================================
+NOT DELIVERED (see NOTES.md)
+======================================================================
+  governor party, and therefore true divided_government, is NOT in this panel.
+  Every free machine-readable source checked stops at 2011:
+    - Correlates of State Policy v2.2: govparty_a/b/c and govname1 end 2011
+    - Klarner State Partisan Balance Data (Dataverse): 1937-2011
+  divided_legislature (house vs senate control) IS complete for 1993-2022.
