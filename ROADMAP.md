@@ -1,5 +1,15 @@
 # Roadmap
 
+
+> **Progress note, December 4 2026.** Stage 0 done. Stage 0b (governor party)
+> attempted and closed with a negative result: no source covers 2012-2021, so
+> `divided_government` is unbuildable and the Stage 3 interaction stays blocked.
+> Stage 1 done but only for 2012-2024, via the Census API rather than the crude
+> proxy originally sketched here. Stage 2 onward NOT started: no model has been
+> fitted. See CONCERNS.md, LITERATURE.md and ANALYSIS_PLAN.md, which supersede
+> parts of this file. In particular the literature check found the core
+> hypothesis already published, so the framing here is out of date.
+
 Read [README.md](README.md) first for what the project is and why.
 
 **Honest scale:** Stages 0 through 2 are a few focused weekends. The full thing through
@@ -190,7 +200,7 @@ writes publication LaTeX tables directly. Rating-by-quarter fixed effects on bon
 data is thousands of dummies, and this is where the speed difference stops being
 academic. Pull and clean in Python, model in R, pass Parquet between them.
 
-**Checkpoint:** does your coefficient land anywhere near **7.81 bp per standard
+**Checkpoint:** does your coefficient land anywhere near the published estimate per standard
 deviation**? Not exactly; your sample, period, and controls differ. But same sign, same
 rough magnitude. If you get 300 bp, you have a units bug (percent versus basis points is
 the usual culprit). If you get a negative sign, stop and investigate rather than
@@ -316,7 +326,8 @@ give you a plausible-looking coefficient. Nothing will error.
 So the checkpoints in each stage above are not optional. Validate against something
 **outside** the pipeline:
 
-- a known external number (7.81 bp, the March 2020 spike, California being polarized)
+- a known external number (the published Li/Tang/Cloyd estimate once verified, the
+  March 2020 spike, California being polarized)
 - a count you computed by hand (how many bonds, how many state-years, how many dropped)
 - a handful of individual bonds looked up manually on EMMA and compared to your table
 

@@ -1,0 +1,57 @@
+Stage 2. Analysis panel assembly
+==========================================================================
+This script merges and reports. It fits nothing.
+
+INPUT PANELS
+  polarization      1387 rows  1993-2022  states=50  non-empty rows=1387
+  state fiscal       650 rows  2012-2024  states=50  non-empty rows=650
+  governor party    1350 rows  1996-2022  states=50  non-empty rows=1095
+
+GOVERNOR COVERAGE INSIDE THE FISCAL WINDOW
+  fiscal window: 2012-2024
+  governor state-years coded in that window: 295 of 550
+
+MERGE LADDER
+step                                                           rows
+0  polarization state-years                                    1387
+1  inner join on state fiscal panel                             550
+2  left join governor party (adds columns, not rows)            550
+3  outcome variable present                                     550
+4  polarization present                                         550
+5  consistent Census debt definition (2012-2021)                500
+
+WHAT EACH STEP COST
+  step 1 dropped 837 polarization state-years that
+         fall outside the Census fiscal window (2012-2024).
+  step 5 dropped 50 state-years from 2022-2024, where Census
+         retired the 44T/24T/34T item codes. Those rows are kept in
+         the written panel and flagged, not deleted.
+
+ANALYSIS WINDOW (consistent definition)
+  state-years: 500
+  states:      50
+  years:       2012-2021
+  balanced:    500 of 500 (yes)
+
+KEY VARIABLE SUMMARY, analysis window
+  effective_interest_rate    n= 500 mean=        0.0378 sd=       0.0098
+  polarization               n= 500 mean=        1.6763 sd=       0.4868
+  distance_all_pairs         n= 500 mean=        0.9262 sd=       0.3047
+  debt_outstanding           n= 500 mean= 23297534.5080 sd=31040902.5515
+  debt_per_revenue           n= 500 mean=        0.5610 sd=       0.2835
+
+WITHIN-STATE VARIATION
+A two-way fixed-effects design discards all between-state variation.
+What is left is the share of variance that is within state over time.
+  effective_interest_rate    within/total variance = 0.274
+  polarization               within/total variance = 0.070
+
+  A low ratio for polarization means state legislative polarization
+  moves slowly, so a ten-year window gives the design little to work
+  with. This is the main statistical cost of the short fiscal panel,
+  and it is a reason to extend the panel backward before estimating
+  anything.
+
+WROTE
+  /Users/ridhungujja/Downloads/partisan-divergence/data/processed/analysis_panel.csv  (550 rows, 500 flagged in_analysis_window)
+  /Users/ridhungujja/Downloads/partisan-divergence/data/processed/analysis_panel.parquet

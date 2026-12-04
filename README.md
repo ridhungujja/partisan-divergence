@@ -3,9 +3,26 @@
 **Does political polarization raise what US state and local governments pay to borrow,
 even after you account for all the money stuff?**
 
-**Status:** Stage 0 complete. The polarization panel is built and validated
-(1993-2022, 2,730 chamber-years, 50 states). No bond data yet.
-See [ROADMAP.md](ROADMAP.md) for the plan and [NOTES.md](NOTES.md) for decisions.
+**Status, December 4 2026.** Data collection and background research done. **No
+analysis has been run and no model has been fitted**, by design.
+
+What exists: a validated state legislative polarization panel (1993-2022, 2,730
+chamber-years), a state government fiscal panel from the Census API (2012-2024),
+a partial governor party panel, and a merged analysis panel whose usable window
+is **500 state-years: 50 states, 2012-2021, balanced**.
+
+Still no municipal bond data. The outcome variable is a Census fiscal proxy and
+a weak one; read [data/processed/CODEBOOK.md](data/processed/CODEBOOK.md) before
+using it.
+
+**Start here:**
+[CONCERNS.md](CONCERNS.md) for what needs a decision,
+[DISCLOSURE.md](DISCLOSURE.md) for what the agent decided and the AI disclosure,
+[LITERATURE.md](LITERATURE.md) for what is already published (the core
+hypothesis is taken),
+[ANALYSIS_PLAN.md](ANALYSIS_PLAN.md) for the plan,
+[NOTES.md](NOTES.md) for decisions,
+[ROADMAP.md](ROADMAP.md) for the longer arc.
 
 ![State legislative polarization 1996-2022](reports/figures/stage0_polarization_trends.png)
 
@@ -142,14 +159,25 @@ and it is the closest thing to an experiment available here.
 
 This question has been asked, and the headline answer already exists in print.
 
+>
+> **Correction, Dec 4 2026.** An earlier version of this file gave the Li, Tang &
+> Cloyd effect as 7.81 bp per standard deviation and used it as a validation
+> target. That figure's provenance could not be established and it has been
+> removed. The published paper is paywalled, ScienceDirect blocks automated
+> access, and OpenAlex holds no abstract. A search result reports 14.7 bp from a
+> 2018 working paper version, which is also unverified. Do not use any
+> basis-point figure from this paper until the PDF has been read. See
+> LITERATURE.md.
+
 - **Li, Tang & Cloyd (2024),** *Global Finance Journal* 63:101039. State legislative
   polarization and state bond yields. A one standard deviation rise in polarization
-  raises yields by about **7.81 bp**, and the effect is **stronger for GO bonds**. That is
+  raises yields, and the effect is **stronger for GO bonds**. That is
   this project's main hypothesis and its mechanism test, both already published.
 - **Finance Research Letters (2022).** County level polarization (defined as D and R
   vote shares being close together) and municipal offering yields during COVID. More
   polarized counties paid more, and more so where cases were worse.
-- **Dagostino & Nakhmurina.** Partisan *alignment* rather than polarization: cities whose
+- **Dagostino & Nakhmurina (2026),** *Journal of Accounting Research* 64(4):1733-1770.
+  Partisan *alignment* rather than polarization: cities whose
   mayor shares the governor's party pay about 9 bp less. Regression discontinuity,
   1,045 cities, 2005 to 2019.
 
@@ -157,7 +185,8 @@ This question has been asked, and the headline answer already exists in print.
 
 1. The question is real. Referees in finance journals thought it was worth publishing,
    which means it is not a toy.
-2. You have a **number to hit**. If your pipeline produces something near 7.81 bp with a
+2. You would have a **number to hit**, once it is verified. See LITERATURE.md: the
+   published magnitude is NOT yet confirmed. If your pipeline produces something near it with a
    comparable design, your pipeline works. If it produces 400 bp or a negative sign, you
    have a bug. Most student projects have no way to tell. You do.
 3. **Do not claim novelty you do not have.** Frame this as replication plus extension.
@@ -179,5 +208,5 @@ Credible extensions, since the main effect is taken:
 
 ## 8. What this is not
 
-Not investment advice, and not a trading strategy. A 7.81 bp effect that is already
+Not investment advice, and not a trading strategy. A single-digit-basis-point effect that is already
 published is not an exploitable edge. This is a measurement project.
